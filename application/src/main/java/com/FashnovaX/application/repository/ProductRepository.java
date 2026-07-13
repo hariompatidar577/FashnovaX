@@ -11,5 +11,5 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 
 
     //kisi specific category ke sare product nikalne ke liye
-    List<Product>findByCategoryId(Long categoryId);
+    List<Product>findByCategory_CategoryId(Long categoryId);
 }
