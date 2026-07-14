@@ -35,4 +35,9 @@ public class ProductServices {
     public List<Product> getAllProducts() {
         return productRepository.findAll();
     }
+
+
+    public List<Product>getProductsByCategoryId(Long categoryId) {
+        return productRepository.findByCategory_CategoryId(categoryId);
+    }
 }
