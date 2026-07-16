@@ -11,5 +11,4 @@ public class 	Application {
 		System.out.println("heyy..");
 		System.out.println("FAsnovax");
 	}
-
 }
