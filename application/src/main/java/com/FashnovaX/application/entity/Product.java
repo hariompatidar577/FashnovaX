@@ -20,6 +20,7 @@ public class Product {
     @Column(name = "product_name", nullable = false)
     private String productName;
 
+    //iska price change n skrne pr change ho jayega jb bhi increase hoonge prices
     @Column(name = "price", nullable = false)
     private Double price;
 
