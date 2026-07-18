@@ -1,7 +1,15 @@
 package com.FashnovaX.application.entity;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Entity
+@Table(name = "order_items")
 public class OrderItem {
 
 
@@ -29,4 +37,6 @@ public class OrderItem {
     //kharida tb price kya tha mtlb agr iska price pdta he to ye increase nhi hoga jo already orderd he
     @Column(nullable = false)
     private Double price;
+
+
 }
